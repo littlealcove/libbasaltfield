@@ -14,18 +14,29 @@ void square_value() {
     (void)square;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int calm_grove();
-extern "C" void sable_boulder();
-extern "C" void subtle_delta();
-extern "C" void serene_kite();
-extern "C" void swift_thorn();
+extern "C" void bright_canyon();
+extern "C" void lucid_vale();
 
 int main() {
     digit_count();
     square_value();
-    sable_boulder();
-    subtle_delta();
-    serene_kite();
-    swift_thorn();
+    balanced_sum();
+    small_factorial();
+    bright_canyon();
+    lucid_vale();
     return calm_grove();
 }
